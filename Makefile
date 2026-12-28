@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-properties
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-properties
 VERSION := 0.3.0
+DESCRIPTION := Java properties grammar for tree-sitter
 
 # repository
 SRC_DIR := src
