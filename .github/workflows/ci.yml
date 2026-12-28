@@ -33,6 +33,7 @@ jobs:
         with:
           path: examples/quarkus
           repository: quarkusio/quarkus
+          ref: 8e66222c0e44cfe03bec92d7ed1dcc6180239f7b
           sparse-checkout-cone-mode: false
           sparse-checkout: |-
             **/*.properties
@@ -43,6 +44,7 @@ jobs:
         with:
           path: examples/spring-boot
           repository: spring-projects/spring-boot
+          ref: f92bec5ab820fa1a8792bcae369f93748d67206e
           sparse-checkout-cone-mode: false
           sparse-checkout: "**/*.properties"
       - name: Run parser tests
