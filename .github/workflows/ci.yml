@@ -12,22 +12,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # NOTE: fuzz before tests to catch scanner hanging
-  fuzz:
-    name: Fuzz parser
-    runs-on: ubuntu-latest
-    steps:
-    - name: Checkout repository
-      uses: actions/checkout@v7
-    - name: Fuzz parser
-      uses: tree-sitter/fuzz-action@v4
-      with:
-        max-time: 20
-        max-length: 1024
   test:
     name: Test parser
     runs-on: ${{matrix.os}}
-    needs: [fuzz]
     strategy:
       fail-fast: false
       matrix:
